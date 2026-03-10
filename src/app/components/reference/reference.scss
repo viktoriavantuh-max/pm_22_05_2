@@ -1,0 +1,32 @@
+
+.reference {
+  margin-top: 20px;
+  margin-bottom: 15px;
+
+  .reference {
+    display: flex;
+    justify-content: flex-start;
+    gap: 30px;
+
+    .ref-block {
+     
+
+      p {
+        margin: 2px;
+        color:  #444;
+
+        &:nth-child(2) {
+          font-weight: bold;
+          color: #666;
+        }
+      }
+    }
+
+    .divider {
+      width: 2px;
+      background-color: #f2c100;
+      height: 60px;
+      align-self: center;
+    }
+  }
+}

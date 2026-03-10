@@ -1,0 +1,21 @@
+.skills-list{
+list-style:none;
+padding-left:4px;
+}
+
+.skills-list li{
+position:relative;
+padding-left:23px;
+margin-bottom:15px;
+font-weight: 300;
+}
+
+.skills-list li::before{
+content:"";
+position:absolute;
+left:0;
+top:10px;
+width:6px;
+height:6px;
+background:#f2c100;
+}

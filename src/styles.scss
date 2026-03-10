@@ -1,1 +1,41 @@
-/* You can add global styles to this file, and also import other style files */
+body{
+font-family: Roboto, Arial, sans-serif;
+color:#444;
+margin:0;
+padding:0;
+}
+
+.container{
+background:#fff;
+max-width:1000px;
+margin:40px auto;
+box-shadow:0 0 15px rgba(0,0,0,0.1);
+}
+
+.card-title{
+color:#f2c100;
+font-weight:700;
+font-size:18px;
+margin-bottom:10px;
+text-transform:uppercase;
+}
+
+.skills-list{
+list-style:none;
+padding-left:0;
+}
+
+.skills-list li{
+margin-bottom:10px;
+}
+
+.hobbies-list{
+display:flex;
+gap:40px;
+margin-top:20px;
+}
+
+.hobby img{
+width:55px;
+height:55px;
+}

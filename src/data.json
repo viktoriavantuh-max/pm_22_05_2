@@ -1,0 +1,27 @@
+{
+  "person": {
+    "firstName": "David",
+    "lastName": "Anderson",
+    "position": "UX DESIGNER"
+  },
+  "skills": [
+    "Photoshop",
+    "Illustrator",
+    "InDesign",
+    "After Effects"
+  ],
+  "jobs": [
+    {
+      "position": "Senior UX Designer",
+      "year": "2020",
+      "company": "Company Name / Location",
+      "description": "Lorem ipsum is simply dummy text."
+    },
+    {
+      "position": "User Interface Designer",
+      "year": "2016",
+      "company": "Company Name / Location",
+      "description": "Lorem Ipsum is simply dummy text."
+    }
+  ]
+}

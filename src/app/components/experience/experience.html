@@ -1,0 +1,29 @@
+<div class="experience">
+
+<h2 class="card-title" (click)="toggle()">
+EXPERIENCE
+</h2>
+
+@if(show){
+
+<div>
+
+@for(job of jobs; track job){
+
+<div class="job-item">
+
+<h4>{{job.position}} - {{job.year}}</h4>
+
+<p class="company">{{job.company}}</p>
+
+<p>{{job.description}}</p>
+
+</div>
+
+}
+
+</div>
+
+}
+
+</div>
