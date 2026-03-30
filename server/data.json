@@ -1,9 +1,9 @@
 {
   "person": {
-    "firstName": "David",
+    "firstName": "Devid",
     "lastName": "Anderson",
     "position": "UX DESIGNER"
   },
-  "skills": ["Photoshop", "Illustrator"],
+  "skills": [],
   "jobs": []
 }
